@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+</head>
+<body>
+    <h1>Welcome to the Admin Page</h1>
+    <p>You have admin access.</p>
+    <h1>Upload File</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button type="submit">Upload</button>
+    </form>
+    <h1>send a message to us</h1>
+    <input type="text" id="message" placeholder="Type your message here">
+    <button id="sendMessage">Send</button>
+    <h1 id="responseMessage"></h1>
+    <form action="/sum" method="post">
+        <h1>Calculate Sum</h1>
+        <input type="text" name="num" placeholder="write a calculation and submit">
+        <button type="submit">Calculate</button>
+    </form>
+    <script src="app.js"></script>
+</body>
+</html>
